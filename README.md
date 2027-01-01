@@ -36,6 +36,8 @@
 - [Future Improvements](#future-improvements)
 - [References](#references)
 - [License](#license)
+- [System Architecture](docs/system-architecture.md)
+- [Data Strategy and Source Selection](docs/data-strategy.md)
 
 ---
 
@@ -364,7 +366,7 @@ The final model will be selected based on out-of-sample forecasting performance,
 ## Project Structure
 
 ```text
-ghana-energy-forecasting/
+ghana-energy-forecast/
 │
 ├── data/
 │   ├── raw/
@@ -572,6 +574,14 @@ Accurate electricity demand forecasting can contribute to:
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+
+
+## Documentation
+
+- [System Architecture](docs/system-architecture.md)
+- [Data Strategy and Source Selection](docs/data-strategy.md)
+
 
 ---
 
